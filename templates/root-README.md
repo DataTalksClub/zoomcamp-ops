@@ -38,7 +38,7 @@
 | Course materials | [GitHub repository]({{REPO_URL}}) |
 | Video lectures | [YouTube playlist]({{YOUTUBE_PLAYLIST_URL}}) |
 | Documentation | [Zoomcamp Logistics](https://datatalks.club/docs/courses/zoomcamp-logistics/) · [{{COURSE}} Zoomcamp](https://datatalks.club/docs/courses/{{COURSE_SLUG}}-zoomcamp/) |
-| Course platform (deadlines, homework) | [courses.datatalks.club](https://courses.datatalks.club/) |
+| Course platform (deadlines, homework) | [datatalks.club/courses](https://datatalks.club/courses) |
 | Slack channel | [#course-{{COURSE_SLUG}}]({{SLACK_CHANNEL_URL}}) |
 | Announcements | [Telegram]({{TELEGRAM_URL}}) |
 | FAQ | [FAQ document](https://datatalks.club/faq/{{COURSE_SLUG}}-zoomcamp.html) |

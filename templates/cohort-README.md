@@ -23,7 +23,7 @@
 ## Deadlines
 
 All deadlines and submission forms are on the
-[course platform](https://courses.datatalks.club/).
+[course platform](https://datatalks.club/courses).
 
 ## Office Hours
 
