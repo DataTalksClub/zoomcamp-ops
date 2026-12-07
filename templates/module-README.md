@@ -27,7 +27,7 @@
 ## Homework
 
 [Homework {{N}}](homework.md) — the deadline and submission form are on the
-[course platform](https://courses.datatalks.club/).
+[course platform](https://datatalks.club/courses).
 
 ## Optional / Extras
 
